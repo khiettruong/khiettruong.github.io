@@ -56,6 +56,6 @@ paralinguistics / spoken conversational ai / voice technology / social signal pr
 
 {% for post in site.posts limit:3 %}
   <p>
-    <a href="{{ post.url | relative_url }}">{{ post.title}}</a>
+    <a href="{{ post.url | relative_url }}">- {{ post.title}}</a>
   </p>
 {% endfor %}
