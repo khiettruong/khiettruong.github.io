@@ -5,10 +5,10 @@ date:   2026-10-01
 show_date: true
 categories: jekyll update
 header:
-  teaser: /assets/images/interspeech2026.jpg
+  teaser: /assets/images/interspeech2026.JPG
 
 ---
-![My Post Image](/assets/images/interspeech2026.jpg)
+![My Post Image](/assets/images/interspeech2026.JPG)
 <p class="post-date">{{ page.date | date: "%B %-d, %Y" }}</p>
 
 Had a great week at Interspeech 2026 in Sydney, Australia! It was great seeing old colleagues, new colleagues, chairing sessions! We had two publications:
