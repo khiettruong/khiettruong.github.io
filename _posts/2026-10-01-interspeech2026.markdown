@@ -1,6 +1,6 @@
 ---
 layout: post
-title:  "First VoCS Winterschool, Asp, Switzerland"
+title:  "Interspeech 2026, Sydney, Australia"
 date:   2026-10-01
 show_date: true
 categories: jekyll update
