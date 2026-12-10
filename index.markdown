@@ -44,6 +44,12 @@ paralinguistics / spoken conversational ai / voice technology / social signal pr
 - **IEEE ICASSP, LREC:** i also review for these conferences
 - **Member of Editorial Board Computer Speech and Language:** 2021 - 2025
 - **Associate Editor IEEE Transactions of Affective Computing:** 2019 - 2023
+
+# In the media
+- [AI kan diabetes vaststellen op basis van je stem](https://www.newscientist.nl/nieuws/ai-kan-diabetes-vaststellen-op-basis-van-je-stem/) 13-10-2026
+- [TV Program We Gaan Het Maken](https://www.bnnvara.nl/wegaanhetmaken) 09-03-2021
+- [Door mijn Siri-schaamte heb ik voorlopig geen butler in mijn broekzak](https://www.nu.nl/weekend/6012322/door-mijn-siri-schaamte-heb-ik-voorlopig-geen-butler-in-mijn-broekzak.html) 22-11-2019
+- SLIMME COMPUTERS: Kan een robot de emoties in jouw stem herkennen? - Universiteit van Nederland 29-03-2017
 												
 
 # Most recent news
