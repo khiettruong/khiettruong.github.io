@@ -1,0 +1,18 @@
+---
+layout: post
+title:  "First VoCS Winterschool, Asp, Switzerland"
+date:   2026-10-01
+show_date: true
+categories: jekyll update
+header:
+  teaser: /assets/images/interspeech2026.jpg
+
+---
+![My Post Image](/assets/images/interspeech2026.jpg)
+<p class="post-date">{{ page.date | date: "%B %-d, %Y" }}</p>
+
+Had a great week at Interspeech 2026 in Sydney, Australia! It was great seeing old colleagues, new colleagues, chairing sessions! We had two publications:
+
+- Li, R., Janse, E., Heylen, D. K. J., & Truong, K. P. (2026). Hearing Smiles in the Crowd: How Babble Noise Shapes Smiled Speech Perception. Proceedings of Interspeech, 4690–4694. https://www.isca-archive.org/interspeech_2026/li26t_interspeech.pdf
+- Zhong, T. Y., Tejedor-Garcia, C., Truong, K. P., Maas, J., Ten Bosch, L., & Bloem, B. R. (2026). A Benchmark for Early-stage Parkinson’s Disease Detection from Speech. Proceedings of Interspeech, 7532–7537. https://www.isca-archive.org/interspeech_2026/zhong26b_interspeech.pdf
+
