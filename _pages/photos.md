@@ -7,6 +7,10 @@ classes: wide
 author_profile: true
 permalink: /photos/
 gallery:
+    - url: /assets/images/DSC04892.JPG
+      image_path: /assets/images/DSC04892.JPG
+      alt: "Steam Valley, IS"
+      title: "Steam Valley, IS"
     - url: /assets/images/ThePeak.JPG
       image_path: /assets/images/ThePeak.JPG
       alt: "The Peak, Hong Kong"
